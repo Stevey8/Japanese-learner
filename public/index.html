@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>日本語 Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- TODAY TAB -->
+    <div class="tab-content active" id="tab-today">
+      <div class="top-bar">
+        <h1 class="top-bar__title">今日</h1>
+        <button class="icon-btn" id="btn-refresh" title="Regenerate plan">↺</button>
+      </div>
+      <div id="today-content" class="tab-body">
+        <div class="empty-state">
+          <p class="empty-state__msg">No plan yet for today.</p>
+          <button class="btn btn--primary" id="btn-generate">Generate Today's Plan</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROGRESS TAB -->
+    <div class="tab-content" id="tab-progress">
+      <div class="top-bar">
+        <h1 class="top-bar__title">進捗</h1>
+      </div>
+      <div id="progress-content" class="tab-body">
+        <div class="loading">Loading…</div>
+      </div>
+    </div>
+
+    <!-- VOCAB TAB -->
+    <div class="tab-content" id="tab-vocab">
+      <div class="top-bar">
+        <h1 class="top-bar__title">単語</h1>
+      </div>
+      <div id="vocab-content" class="tab-body">
+        <div class="loading">Loading…</div>
+      </div>
+    </div>
+
+    <!-- TAB BAR -->
+    <nav class="tab-bar">
+      <button class="tab-btn active" data-tab="today">
+        <span class="tab-btn__icon">📅</span>
+        <span class="tab-btn__label">今日</span>
+      </button>
+      <button class="tab-btn" data-tab="progress">
+        <span class="tab-btn__icon">📈</span>
+        <span class="tab-btn__label">進捗</span>
+      </button>
+      <button class="tab-btn" data-tab="vocab">
+        <span class="tab-btn__icon">📖</span>
+        <span class="tab-btn__label">単語</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

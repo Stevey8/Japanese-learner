@@ -1,0 +1,17 @@
+{
+  "name": "japanese-tracker",
+  "version": "1.0.0",
+  "description": "Daily Japanese study tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "better-sqlite3": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "node-cron": "latest",
+    "node-notifier": "latest"
+  }
+}
